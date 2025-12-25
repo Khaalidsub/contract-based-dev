@@ -1,4 +1,5 @@
 packages:
   - 'apps/*'
   - 'libs/shared/contract'
+  - 'libs/shared/*'
 autoInstallPeers: true

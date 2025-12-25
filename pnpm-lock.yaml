@@ -20,6 +20,9 @@ importers:
       '@ts-rest/core':
         specifier: ^3.52.1
         version: 3.52.1(@types/node@20.19.9)(zod@3.22.3)
+      '@ts-rest/nest':
+        specifier: ^3.52.1
+        version: 3.52.1(@nestjs/common@11.1.10(reflect-metadata@0.1.14)(rxjs@7.8.2))(@nestjs/core@11.1.10)(@ts-rest/core@3.52.1(@types/node@20.19.9)(zod@3.22.3))(rxjs@7.8.2)(zod@3.22.3)
       axios:
         specifier: ^1.6.0
         version: 1.13.2
@@ -204,6 +207,9 @@ importers:
 
   apps/backend:
     dependencies:
+      '@contract-based-dev/contract':
+        specifier: workspace:*
+        version: link:../../libs/shared/contract
       '@nestjs/common':
         specifier: ^11.0.0
         version: 11.1.10(reflect-metadata@0.1.14)(rxjs@7.8.2)
@@ -222,6 +228,9 @@ importers:
       tslib:
         specifier: ^2.3.0
         version: 2.8.1
+      zod:
+        specifier: ^3.22.3
+        version: 3.22.3
     devDependencies:
       '@nestjs/testing':
         specifier: ^11.0.0
@@ -2445,6 +2454,18 @@ packages:
     peerDependenciesMeta:
       '@types/node':
         optional: true
+      zod:
+        optional: true
+
+  '@ts-rest/nest@3.52.1':
+    resolution: {integrity: sha512-6Abk9tRu0yxBv6PORAU6RIRizRQTQow7VeZ41j9vfEXXYUcR6DnkltGVIGSBepkg50wwJ9ygr0fplwNoWUUkBw==}
+    peerDependencies:
+      '@nestjs/common': ^9.0.0 || ^10.0.0 || ^11.0.0
+      '@nestjs/core': ^9.0.0 || ^10.0.0 || ^11.0.0
+      '@ts-rest/core': ~3.52.0
+      rxjs: ^7.1.0
+      zod: ^3.22.3
+    peerDependenciesMeta:
       zod:
         optional: true
 
@@ -10764,6 +10785,15 @@ snapshots:
   '@ts-rest/core@3.52.1(@types/node@20.19.9)(zod@3.22.3)':
     optionalDependencies:
       '@types/node': 20.19.9
+      zod: 3.22.3
+
+  '@ts-rest/nest@3.52.1(@nestjs/common@11.1.10(reflect-metadata@0.1.14)(rxjs@7.8.2))(@nestjs/core@11.1.10)(@ts-rest/core@3.52.1(@types/node@20.19.9)(zod@3.22.3))(rxjs@7.8.2)(zod@3.22.3)':
+    dependencies:
+      '@nestjs/common': 11.1.10(reflect-metadata@0.1.14)(rxjs@7.8.2)
+      '@nestjs/core': 11.1.10(@nestjs/common@11.1.10(reflect-metadata@0.1.14)(rxjs@7.8.2))(@nestjs/platform-express@11.1.10)(reflect-metadata@0.1.14)(rxjs@7.8.2)
+      '@ts-rest/core': 3.52.1(@types/node@20.19.9)(zod@3.22.3)
+      rxjs: 7.8.2
+    optionalDependencies:
       zod: 3.22.3
 
   '@tsconfig/node10@1.0.12': {}

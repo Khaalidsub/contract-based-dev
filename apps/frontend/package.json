@@ -1,0 +1,12 @@
+{
+  "name": "@contract-based-dev/frontend",
+  "version": "0.0.1",
+  "private": true,
+  "nx": {
+    "name": "frontend"
+  },
+  "dependencies": {
+    "@tanstack/react-query": "^5.90.12",
+    "react-router-dom": "^7.11.0"
+  }
+}

@@ -1,8 +1,11 @@
 {
-  "name": "@contract-based-dev/contrat-client",
+  "name": "@contract-based-dev/contract-client",
   "version": "0.0.1",
   "main": "./src/index.ts",
   "types": "./src/index.ts",
+  "dependencies": {
+    "@contract-based-dev/contract":"workspace:*"
+  },
   "exports": {
     ".": {
       "types": "./src/index.ts",

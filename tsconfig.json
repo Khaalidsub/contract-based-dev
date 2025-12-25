@@ -16,7 +16,7 @@
       "path": "./libs/shared/contract"
     },
     {
-      "path": "./libs/shared/contrat-client"
+      "path": "./libs/shared/contract-client"
     }
   ]
 }

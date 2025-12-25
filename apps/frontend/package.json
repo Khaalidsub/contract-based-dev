@@ -7,6 +7,7 @@
   },
   "dependencies": {
     "@tanstack/react-query": "^5.90.12",
-    "react-router-dom": "^7.11.0"
+    "react-router-dom": "^7.11.0",
+    "@contract-based-dev/contract-client": "workspace:*"
   }
 }

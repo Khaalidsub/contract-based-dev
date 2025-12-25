@@ -1,6 +1,8 @@
 import { Routes, Route, Link } from 'react-router-dom';
 import NxWelcome from './nx-welcome';
 import { ApiData } from '../components/ApiData';
+import { Providers } from '../providers';
+import { Users } from '../components/Users';
 
 export function App() {
   return (
@@ -10,11 +12,22 @@ export function App() {
           Home
         </Link>
         <Link to="/api">API Data</Link>
+        <Link to="/users" className="ml-4">
+          Users
+        </Link>
       </nav>
 
       <Routes>
         <Route path="/" element={<NxWelcome title="frontend" />} />
         <Route path="/api" element={<ApiData />} />
+        <Route
+          path="/users"
+          element={
+            <Providers>
+              <Users />
+            </Providers>
+          }
+        />
       </Routes>
     </div>
   );
